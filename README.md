@@ -29,3 +29,8 @@ Claude: Just hit me up on Telegram, I'll sort it out.
 Him: I don't have Telegram...
 
 Claude: ... This does not bode well.
+
+## Skills
+
+- **[shauryagangrade/scout-issue](https://github.com/shauryagangrade/scout-issue)** - Finds and ranks GitHub issues matched to your skills, experience, and time for open-source contributions.
+- **[shauryagangrade/intent-drift-skill](https://github.com/shauryagangrade/intent-drift-skill)** - Detects when AI-assisted coding drifts from the original goal and prompts you to re-align.
